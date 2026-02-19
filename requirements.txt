@@ -1,0 +1,15 @@
+torch
+transformers
+numpy
+pandas
+scikit-learn
+sentencepiece
+protobuf
+streamlit
+streamlit-option-menu
+streamlit-lottie
+requests
+deep-translator
+opencv-python
+mediapipe
+librosa
